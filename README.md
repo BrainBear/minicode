@@ -8,8 +8,6 @@
 
 每章独立，进入 `chXX_...` 目录，读 `README.md`，运行 `agent.py`。
 
-路线图参考 [plan.md](./plan.md)。
-
 ## 环境准备
 
 ### 1. 安装 uv
